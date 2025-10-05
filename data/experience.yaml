@@ -1,0 +1,31 @@
+- company: UNIVERSITY  OF ARIZONA - UAIR
+  roles:
+    - role: Data Engineer Intern 
+      details: |
+        ● Designed and deployed scalable ETL pipelines using AWS Glue, PySpark, and SQL to ingest and process API and S3 data, improving data 
+        refresh times by 30% across a 2TB+ data warehouse. 
+        ● Built and maintained end-to-end data ingestion workflows for enterprise systems and 30+ source systems supporting daily availability of 
+        analytics for 200+ university decision-makers. 
+        ● Validated and transformed high-volume structured datasets in collaboration with analysts and engineers, increasing data accuracy to 99.9% 
+        and reducing manual QA efforts by 40%. 
+        ● Evaluated and integrated AWS DMS (Data Migration Service) and Secrets Manager for ELT pipeline enhancements, developing reusable 
+        IBM Datastage jobs that cut script deployment time by 50% and reduced credential errors to zero. 
+      date: 01.2025 -  Present
+
+- company: WIPRO TECHNOLOGIES
+  page: 1
+  roles: 
+    - role:  Data Engineer 
+      tools: SQL, Flink, Kafka
+      details: |
+        ● Developed and maintained robust ETL pipelines with Apache Spark and Hadoop, reducing data processing time by 40% and supporting 
+        faster, scalable data transformations for business intelligence reporting. 
+        ● Engineered delta lake on Azure architectures, scaling data warehouses and optimizing data accessibility, enabling seamless access for 5+ 
+        teams across analytics and product functions. 
+        ● Orchestrated Custom-built ETL solutions utilizing Azure Data Factory and Microsoft Fabric, facilitating data intake from various sources 
+        and transforming data for daily analytics, consequently guaranteeing smooth connection with reporting dashboards. 
+        ● Implemented advanced SQL performance optimization strategies, resulting in a 40% reduction in query execution times and enhanced 
+        database responsiveness for more than 500 users. 
+        ● Partnered with the DevOps team to establish CI/CD pipelines for data integration workflows, halving deployment time and decreasing 
+        manual involvement in the ETL process. 
+      date: 04.2022 - 05.2024

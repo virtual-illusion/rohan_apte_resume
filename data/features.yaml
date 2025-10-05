@@ -1,0 +1,51 @@
+about:
+  name: Rohan Apte
+  tagline: Data Engineer
+  phone: "5070*4****"
+  email: rohanca1209@gmail.com
+  
+  details: |
+    Hands-on Data Engineer graduating in DECEMBER 2025, proficient in Azure, Snowflake, Databricks, and pipeline orchestration. Experienced 
+    in building and optimizing ETL/ELT workflows for data solutions. Actively pursuing full-time F-1 STEM OPT opportunities. 
+
+
+skills:
+  - groupName: Databases & Visualization
+    list:
+      - Grafana - Kibana - PowerBI
+      - InfluxDB - TICK Stack
+
+  - groupName: Data Analysis & Analytics
+    list:
+      - Python - R - SQL
+      - Excel - Minitab - SPSS
+      - GAMS - PuLP - OR Tools
+
+  - groupName: Programming & Systems
+    list:
+      - C# - Git - Docker - NGINX
+      - Linux - CentOS RHEL
+
+interests:
+  - Data Science
+  - AI Applications
+  - Optimization Problems
+
+languages:
+  - name: Marathi
+    level: Native
+
+  - name: English
+    level: Professional
+    
+
+certificates:
+  - title: "Supervised Learning: Regression"
+    subtitle: Coursera
+    date: "2020"
+    link: https://xkcd.com/605/ # This link will be on title level.
+
+  - title: "Supervised Learning: Classification"
+    subtitle: Coursera
+    date: "2020"
+    link: https://xkcd.com/388/

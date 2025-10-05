@@ -1,0 +1,11 @@
+projects:
+- title: "Microsoft Bing News API  "
+  subtitle: "University of Arizona"
+  date: "2025"
+  details: |
+     ● Developed and automated a real-time streaming data ingestion pipeline using Microsoft Fabric, integrating Microsoft Bing Search API with 
+      a REST API connection to pull the latest news, yielding insights from up to 100 articles every 24 hours. 
+      ● Wrangled, processed, and cleaned ingested JSON data using Spark within Databricks notebooks, applying transformations to isolate key 
+      news information fields (e.g., title, description) and creating a structured DataFrame for analysis. 
+      ● Scheduled end-to-end ELT pipeline automation to run daily, applying dynamic parameters for customized keyword searches, and 
+      implemented date filters and rounded sentiment scores for improved visual clarity. 
